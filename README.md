@@ -421,6 +421,4 @@ Building QuickAI taught me that the interesting engineering in AI applications i
 
 ---
 
-## License
 
-MIT
